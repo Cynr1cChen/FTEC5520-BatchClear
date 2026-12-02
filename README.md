@@ -8,6 +8,7 @@
 [![React 19](https://img.shields.io/badge/Frontend-React%2019%20%2B%20Vite%206-61DAFB?logo=react&logoColor=black)](prototype/frontend/)
 [![Empirical Study 236 Runs](https://img.shields.io/badge/55--Book%20Study-236%20Settlements-4F46E5)](prototype/verification/rule_study_results.json)
 [![Replay Parity](https://img.shields.io/badge/Live%20%E2%89%A1%20Replay-1--Wei%20Verified-1D4ED8)](prototype/frontend/src/lib/reconcile.ts)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Release%20v1.0.0%20(7m%2031s)-0D9488)](https://github.com/Cynr1cChen/FTEC5520-BatchClear/releases/tag/v1.0.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669.svg)](LICENSE)
 
 > **CUHK FTEC5520A · Applied Blockchain and Cryptocurrencies · Group 9**
@@ -19,6 +20,10 @@
 <p align="center">
   <img src="assets/workbench_view1.png" alt="BatchClear View 1 — Core Arena (Acts 1–4)" width="49%" />
   <img src="assets/workbench_view2.png" alt="BatchClear View 2 — Clearing Rule Lab (Act 5)" width="49%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Cynr1cChen/FTEC5520-BatchClear/releases/tag/v1.0.0"><strong>Watch / Download Full Prototype Demonstration Video (7m 31s MP4 — Release v1.0.0)</strong></a>
 </p>
 
 ---
@@ -180,6 +185,7 @@ python3 verification/analyze_rule_study.py runtime/rule_study_trace.json verific
 
 | Resource | Language | Description |
 | :--- | :--- | :--- |
+| [Prototype Demo Video (Release v1.0.0)](https://github.com/Cynr1cChen/FTEC5520-BatchClear/releases/tag/v1.0.0) | Screen Recording (7m 31s) | Full end-to-end 5-Act Hardhat Live + Replay demonstration video (MP4) |
 | [Smart Contracts](prototype/contracts/) & [Tests](prototype/test/) | Solidity / JS | 7 contracts (`0.8.20`) and 21 deterministic Hardhat tests |
 | [Verification Traces & Study](prototype/verification/) | JSON / Python | 31 demo traces, 55-book study (236 runs), Py-EVM & rollover evidence |
 | [Deep-Dive Principle & Defense Handbook](docs/FTEC5520_项目原理深度学习与答辩通关手册.pdf) | Chinese + EN terms | Full mathematical derivations, protocol mechanics & Q&A preparation |
